@@ -24,3 +24,6 @@ add_custom_target(table_data ALL DEPENDS ${MB_FILE})
 
 install(FILES ${CONF_FILE} DESTINATION "${FCITX_INSTALL_PKGDATADIR}/inputmethod")
 install(FILES ${MB_FILE} DESTINATION "${FCITX_INSTALL_PKGDATADIR}/table")
+
+# wubi-large is under the BSD 3-Clause License, which has to go with the compiled table.
+install(FILES "${PROJECT_SOURCE_DIR}/LICENSES/BSD-3-Clause.txt" DESTINATION "${CMAKE_INSTALL_DOCDIR}")
