@@ -6,6 +6,7 @@ set(TABLE_NAME
   t9
   wubi98 wubi98-pinyin wubi98-single
   wubi98-large
+  wubi-haifeng98
   )
 
 set(MB_FILE)
@@ -24,3 +25,6 @@ add_custom_target(table_data ALL DEPENDS ${MB_FILE})
 
 install(FILES ${CONF_FILE} DESTINATION "${FCITX_INSTALL_PKGDATADIR}/inputmethod")
 install(FILES ${MB_FILE} DESTINATION "${FCITX_INSTALL_PKGDATADIR}/table")
+
+# wubi-large and wubi-haifeng98 are under the BSD 3-Clause License, which has to go with the compiled tables.
+install(FILES "${PROJECT_SOURCE_DIR}/LICENSES/BSD-3-Clause.txt" DESTINATION "${CMAKE_INSTALL_DOCDIR}")

@@ -1,7 +1,7 @@
 [InputMethod]
-Name=Wubi (Large)
+Name=Haifeng Wubi 86
 Icon=fcitx-wubi
-Label=五
+Label=海
 LangCode=zh_CN
 Addon=table
 Configurable=True
